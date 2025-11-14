@@ -32,7 +32,7 @@ export default function ContactPage() {
                 <Mail className="w-6 h-6 text-[#00E5A0] flex-shrink-0 mt-1" />
                 <div>
                   <h3 className="text-white font-semibold mb-1">Email</h3>
-                  <p className="text-gray-400">support@velora.com</p>
+                  <p className="text-gray-400">support@irion.com</p>
                 </div>
               </div>
               <div className="flex items-start gap-4">

@@ -3,17 +3,17 @@ import { Button } from "@/components/ui/button"
 export default function ProductsPage() {
   const products = [
     {
-      name: "Velora Pay",
+      name: "Irion Pay",
       description: "Instant crypto payments for luxury goods worldwide",
       features: ["Multi-chain support", "Instant settlement", "Zero forex fees"]
     },
     {
-      name: "Velora Escrow",
+      name: "Irion Escrow",
       description: "Smart contract-based escrow for secure transactions",
       features: ["Automated escrow", "Dispute resolution", "Blockchain verified"]
     },
     {
-      name: "Velora NFT",
+      name: "Irion NFT",
       description: "Digital certificates of authenticity and ownership",
       features: ["Proof of purchase", "Warranty tracking", "Resale verification"]
     }

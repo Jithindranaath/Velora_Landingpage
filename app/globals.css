@@ -14,7 +14,7 @@ body {
 
 @layer base {
   :root {
-    /* Updated color scheme for Velora: black background, teal-green accents, white text */
+    /* Updated color scheme for Irion: black background, teal-green accents, white text */
     --background: 0 0% 0%;
     --foreground: 0 0% 100%;
     --card: 0 0% 5%;

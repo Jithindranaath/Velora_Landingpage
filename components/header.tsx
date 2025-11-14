@@ -12,7 +12,7 @@ export const Header = ({
       <div className="flex h-[--header-height] bg-[--surface-primary] dark:bg-[--dark-surface-primary]">
         <div className="container mx-auto grid w-full grid-cols-[1fr_max-content_1fr] place-items-center content-center items-center px-6 *:first:justify-self-start">
           <ButtonLink unstyled className="flex items-center ring-offset-2 text-2xl font-bold" href="/" style={{ color: '#00E5A0' }}>
-            Velora
+            Irion
           </ButtonLink>
           <DesktopMenu {...header} />
           <MobileMenu {...header} />

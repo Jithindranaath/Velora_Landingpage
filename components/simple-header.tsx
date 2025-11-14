@@ -1,6 +1,7 @@
 "use client"
 
 import Link from "next/link"
+import Image from "next/image"
 import { useState } from "react"
 import { ChevronDown } from "lucide-react"
 
@@ -11,8 +12,9 @@ export function SimpleHeader() {
     <header className="sticky top-0 z-50 w-full border-b border-gray-800 bg-black/95 backdrop-blur">
       <div className="container mx-auto px-4">
         <div className="flex h-16 items-center justify-between">
-          <Link href="/" className="text-2xl font-bold" style={{ color: '#00E5A0' }}>
-            Velora
+          <Link href="/" className="flex items-center gap-3">
+            <Image src="/Irion.png" alt="Irion" width={40} height={40} className="w-10 h-10" />
+            <span className="text-2xl font-bold" style={{ color: '#00E5A0' }}>Irion</span>
           </Link>
 
           <nav className="hidden md:flex items-center gap-8 absolute left-1/2 transform -translate-x-1/2">

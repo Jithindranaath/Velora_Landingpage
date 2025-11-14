@@ -1,65 +1,44 @@
-import { siteUrl } from "../lib/constants";
-import { basehub } from "basehub";
 import type { MetadataRoute } from "next";
 
-export const revalidate = 1800; // 30 minutes - adjust as needed
-
-export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
-  const data = await basehub().query({
-    site: {
-      pages: {
-        items: {
-          pathname: true,
-        },
-      },
-      blog: {
-        posts: {
-          items: {
-            _slug: true,
-          },
-        },
-      },
-      changelog: {
-        posts: {
-          items: {
-            _slug: true,
-          },
-        },
-      },
+export default function sitemap(): MetadataRoute.Sitemap {
+  const baseUrl = "https://irion.com";
+  
+  return [
+    {
+      url: baseUrl,
+      lastModified: new Date(),
+      changeFrequency: "daily",
+      priority: 1,
     },
-  });
-
-  let index = 1;
-  const formattedPages = data.site.pages.items.map(
-    (page) =>
-      ({
-        url: `${siteUrl}${page.pathname}`,
-        lastModified: new Date(),
-        changeFrequency: "daily",
-        priority: index++,
-      }) satisfies MetadataRoute.Sitemap[number],
-  );
-
-  const formattedBlogPosts = data.site.blog.posts.items.map(
-    (post) =>
-      ({
-        url: `${siteUrl}/blog/${post._slug}`,
-        lastModified: new Date(),
-        changeFrequency: "daily",
-        priority: index++,
-      }) satisfies MetadataRoute.Sitemap[number],
-  );
-
-  const formattedChangelogPosts = data.site.changelog.posts.items.map(
-    (post) =>
-      ({
-        url: `${siteUrl}/changelog/${post._slug}`,
-        lastModified: new Date(),
-        changeFrequency: "daily",
-        priority: index++,
-      }) satisfies MetadataRoute.Sitemap[number],
-  );
-
-  const routes = [...formattedPages, ...formattedBlogPosts, ...formattedChangelogPosts];
-  return routes;
+    {
+      url: `${baseUrl}/products`,
+      lastModified: new Date(),
+      changeFrequency: "weekly",
+      priority: 0.9,
+    },
+    {
+      url: `${baseUrl}/features`,
+      lastModified: new Date(),
+      changeFrequency: "weekly",
+      priority: 0.8,
+    },
+    {
+      url: `${baseUrl}/pricing`,
+      lastModified: new Date(),
+      changeFrequency: "weekly",
+      priority: 0.8,
+    },
+    {
+      url: `${baseUrl}/contact`,
+      lastModified: new Date(),
+      changeFrequency: "monthly",
+      priority: 0.7,
+    },
+    {
+      url: `${baseUrl}/quote`,
+      lastModified: new Date(),
+      changeFrequency: "monthly",
+      priority: 0.7,
+    },
+  ];
 }

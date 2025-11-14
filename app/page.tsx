@@ -13,7 +13,7 @@ export default function Page() {
 
         <div className="relative z-10 container mx-auto px-4 text-center max-w-4xl">
           <h1 className="text-6xl md:text-7xl font-bold text-white mb-6 leading-tight text-balance">
-            Velora: Redefining Global Payments
+            Irion: Redefining Global Payments
           </h1>
           <p className="text-xl md:text-2xl text-gray-300 mb-8 leading-relaxed text-balance">
             One Platform. Any Chain. Real-World Crypto Payments.
@@ -71,9 +71,9 @@ export default function Page() {
       <section className="py-20 bg-black border-t border-gray-900">
         <div className="container mx-auto px-4">
           <div className="text-center mb-16">
-            <h2 className="text-4xl md:text-5xl font-bold text-white mb-4">Velora Solves It — Powered by Algorand</h2>
+            <h2 className="text-4xl md:text-5xl font-bold text-white mb-4">Irion Solves It — Powered by Algorand</h2>
             <p className="text-lg text-gray-300 max-w-2xl mx-auto">
-              Velora eliminates the friction in high-value, cross-border transactions through multi-chain, instant
+              Irion eliminates the friction in high-value, cross-border transactions through multi-chain, instant
               escrow payments backed by blockchain proof.
             </p>
           </div>
@@ -179,7 +179,7 @@ export default function Page() {
                 ))}
               </ul>
               <Button size="lg" className="mt-8 bg-[#00E5A0] text-black hover:bg-[#00D494] font-bold">
-                Experience Velora Checkout
+                Experience Irion Checkout
               </Button>
             </div>
           </div>
@@ -190,7 +190,7 @@ export default function Page() {
       <section className="py-20 bg-black border-t border-gray-900">
         <div className="container mx-auto px-4">
           <div className="text-center mb-16">
-            <h2 className="text-4xl md:text-5xl font-bold text-white mb-4">Why Velora Stands Apart</h2>
+            <h2 className="text-4xl md:text-5xl font-bold text-white mb-4">Why Irion Stands Apart</h2>
           </div>
 
           <div className="overflow-x-auto">
@@ -199,7 +199,7 @@ export default function Page() {
                 <tr className="border-b border-gray-800">
                   <th className="text-left py-4 px-6 text-white font-bold">Feature</th>
                   <th className="text-left py-4 px-6 text-gray-400">Traditional Crypto POS</th>
-                  <th className="text-left py-4 px-6 text-[#00E5A0]">Velora</th>
+                  <th className="text-left py-4 px-6 text-[#00E5A0]">Irion</th>
                 </tr>
               </thead>
               <tbody>
@@ -207,17 +207,17 @@ export default function Page() {
                   {
                     feature: "Chain Support",
                     traditional: "Single Chain",
-                    velora: "Multi-chain (Algorand Core + Bridges)",
+                    irion: "Multi-chain (Algorand Core + Bridges)",
                   },
-                  { feature: "Settlement", traditional: "Delayed", velora: "Instant Smart Escrow" },
-                  { feature: "Authenticity", traditional: "None", velora: "NFT Certificate + Insurance" },
-                  { feature: "Liquidity", traditional: "Fragmented", velora: "Unified Cross-Chain Dashboard" },
-                  { feature: "Trust Layer", traditional: "Absent", velora: "Tokenized Proof + Escrow" },
+                  { feature: "Settlement", traditional: "Delayed", irion: "Instant Smart Escrow" },
+                  { feature: "Authenticity", traditional: "None", irion: "NFT Certificate + Insurance" },
+                  { feature: "Liquidity", traditional: "Fragmented", irion: "Unified Cross-Chain Dashboard" },
+                  { feature: "Trust Layer", traditional: "Absent", irion: "Tokenized Proof + Escrow" },
                 ].map((row, i) => (
                   <tr key={i} className="border-b border-gray-800 hover:bg-gray-950 transition-colors">
                     <td className="py-4 px-6 text-white font-semibold">{row.feature}</td>
                     <td className="py-4 px-6 text-gray-400">{row.traditional}</td>
-                    <td className="py-4 px-6 text-[#00E5A0]">{row.velora}</td>
+                    <td className="py-4 px-6 text-[#00E5A0]">{row.irion}</td>
                   </tr>
                 ))}
               </tbody>
@@ -233,7 +233,7 @@ export default function Page() {
             Building the Trust Layer for Real-World Blockchain Commerce
           </h2>
           <p className="text-lg text-gray-300 leading-relaxed">
-            Velora bridges decentralized trust with the needs of luxury and enterprise markets. We make high-value
+            Irion bridges decentralized trust with the needs of luxury and enterprise markets. We make high-value
             crypto usable in the real world — securely, instantly, and universally.
           </p>
         </div>
@@ -332,7 +332,7 @@ export default function Page() {
       <section className="py-20 bg-gradient-to-b from-black to-gray-950 border-t border-gray-900">
         <div className="container mx-auto px-4 text-center max-w-3xl">
           <h2 className="text-5xl md:text-6xl font-bold text-white mb-4 text-balance">
-            Velora = Payment. Proof. Possession.
+            Irion = Payment. Proof. Possession.
           </h2>
           <p className="text-xl text-gray-300 mb-8">
             Join the network powering the future of real-world blockchain commerce.
