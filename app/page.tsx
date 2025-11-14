@@ -5,11 +5,7 @@ export default function Page() {
   return (
     <>
       {/* Hero Section */}
-      <section className="relative min-h-screen flex items-center justify-center overflow-hidden bg-black">
-        {/* Animated gradient background */}
-        <div className="absolute inset-0 bg-gradient-to-b from-black via-black to-black opacity-90" />
-        <div className="absolute top-0 right-0 w-96 h-96 bg-[#00E5A0]/10 rounded-full blur-3xl animate-pulse" />
-        <div className="absolute bottom-0 left-0 w-96 h-96 bg-[#00E5A0]/10 rounded-full blur-3xl animate-pulse" />
+      <section className="relative min-h-screen flex items-center justify-center overflow-hidden">
 
         <div className="relative z-10 container mx-auto px-4 text-center max-w-4xl">
           <h1 className="text-6xl md:text-7xl font-bold text-white mb-6 leading-tight text-balance">
@@ -38,7 +34,7 @@ export default function Page() {
       </section>
 
       {/* The Problem Section */}
-      <section className="py-20 bg-black border-t border-gray-900">
+      <section className="py-20 border-t border-gray-900/50">
         <div className="container mx-auto px-4">
           <div className="text-center mb-16">
             <h2 className="text-4xl md:text-5xl font-bold text-white mb-4">Global Payments Are Still Broken</h2>
@@ -68,7 +64,7 @@ export default function Page() {
       </section>
 
       {/* Solution Section */}
-      <section className="py-20 bg-black border-t border-gray-900">
+      <section className="py-20 border-t border-gray-900/50">
         <div className="container mx-auto px-4">
           <div className="text-center mb-16">
             <h2 className="text-4xl md:text-5xl font-bold text-white mb-4">Irion Solves It — Powered by Algorand</h2>
@@ -106,7 +102,7 @@ export default function Page() {
       </section>
 
       {/* How It Works */}
-      <section className="py-20 bg-black border-t border-gray-900">
+      <section className="py-20 border-t border-gray-900/50">
         <div className="container mx-auto px-4">
           <div className="text-center mb-16">
             <h2 className="text-4xl md:text-5xl font-bold text-white mb-4">Pay Globally, Instantly, Securely</h2>
@@ -132,7 +128,7 @@ export default function Page() {
       </section>
 
       {/* For Merchants */}
-      <section className="py-20 bg-black border-t border-gray-900">
+      <section className="py-20 border-t border-gray-900/50">
         <div className="container mx-auto px-4">
           <div className="grid md:grid-cols-2 gap-12 items-center">
             <div>
@@ -160,7 +156,7 @@ export default function Page() {
       </section>
 
       {/* For Buyers */}
-      <section className="py-20 bg-black border-t border-gray-900">
+      <section className="py-20 border-t border-gray-900/50">
         <div className="container mx-auto px-4">
           <div className="grid md:grid-cols-2 gap-12 items-center">
             <div className="bg-gradient-to-br from-[#00E5A0]/10 to-transparent border border-[#00E5A0]/20 rounded-lg h-96" />
@@ -187,7 +183,7 @@ export default function Page() {
       </section>
 
       {/* Advantage Table */}
-      <section className="py-20 bg-black border-t border-gray-900">
+      <section className="py-20 border-t border-gray-900/50">
         <div className="container mx-auto px-4">
           <div className="text-center mb-16">
             <h2 className="text-4xl md:text-5xl font-bold text-white mb-4">Why Irion Stands Apart</h2>
@@ -227,7 +223,7 @@ export default function Page() {
       </section>
 
       {/* Vision & Mission */}
-      <section className="py-20 bg-black border-t border-gray-900">
+      <section className="py-20 border-t border-gray-900/50">
         <div className="container mx-auto px-4 max-w-3xl text-center">
           <h2 className="text-4xl md:text-5xl font-bold text-white mb-8">
             Building the Trust Layer for Real-World Blockchain Commerce
@@ -240,7 +236,7 @@ export default function Page() {
       </section>
 
       {/* Business Model */}
-      <section className="py-20 bg-black border-t border-gray-900">
+      <section className="py-20 border-t border-gray-900/50">
         <div className="container mx-auto px-4">
           <div className="text-center mb-16">
             <h2 className="text-4xl md:text-5xl font-bold text-white mb-4">A Scalable and Sustainable Ecosystem</h2>
@@ -266,7 +262,7 @@ export default function Page() {
       </section>
 
       {/* Target Market */}
-      <section className="py-20 bg-black border-t border-gray-900">
+      <section className="py-20 border-t border-gray-900/50">
         <div className="container mx-auto px-4">
           <div className="text-center mb-16">
             <h2 className="text-4xl md:text-5xl font-bold text-white mb-4">Who We Empower</h2>
@@ -292,7 +288,7 @@ export default function Page() {
       </section>
 
       {/* Roadmap */}
-      <section className="py-20 bg-black border-t border-gray-900">
+      <section className="py-20 border-t border-gray-900/50">
         <div className="container mx-auto px-4">
           <div className="text-center mb-16">
             <h2 className="text-4xl md:text-5xl font-bold text-white mb-4">Our Roadmap to Global Expansion</h2>
@@ -329,7 +325,7 @@ export default function Page() {
       </section>
 
       {/* Final CTA */}
-      <section className="py-20 bg-gradient-to-b from-black to-gray-950 border-t border-gray-900">
+      <section className="py-20 border-t border-gray-900/50">
         <div className="container mx-auto px-4 text-center max-w-3xl">
           <h2 className="text-5xl md:text-6xl font-bold text-white mb-4 text-balance">
             Irion = Payment. Proof. Possession.
